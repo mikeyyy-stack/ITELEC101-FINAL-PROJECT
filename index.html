@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ADSSU e-Forms — Government Financial Portal | NGA Accounting Suite</title>
+  
+  <!-- Favicon -->
+  <link rel="icon" type="image/jpeg" href="img/adssu-logo.jpg">
+  
+  <!-- Inter & FontAwesome 6 -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" integrity="sha512-DTOQO9RWCH3ppGqcWaEA1BIZOC6xxalwEsw9c2QQeAIftl+Vegovlnee1c9QX4TctnWMn13TZye+giMm8e2LwA==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+  
+  <!-- Core Stylesheet -->
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  <div class="app-container">
+    
+    <!-- 1. TOP UTILITY BAR (Official PH GOVPH Banner) -->
+    <header class="top-utility-bar">
+      <div class="top-bar-left">
+        <button type="button" class="mobile-menu-btn" id="mobile-menu-btn" title="Toggle Navigation">
+          <i class="fas fa-bars"></i>
+        </button>
+        <img src="img/adssu-logo.jpg" alt="ADSSU Logo" class="topbar-logo" />
+        <div class="ph-gov-badge">
+          <i class="fas fa-sun ph-sun"></i>
+          <span>PH GOVPH</span>
+        </div>
+        <div class="rep-text">
+          Republic of the Philippines • <strong>Agusan del Sur State University (ADSSU)</strong>
+        </div>
+      </div>
+
+      <div class="top-bar-right">
+        <div class="gam-standard-tag">
+          <i class="fas fa-balance-scale"></i>
+          <span>GAM for NGAs Standard</span>
+        </div>
+        <div class="pst-clock-pill">
+          <span class="live-indicator"></span>
+          <span id="pst-clock-text" class="pst-label">Live PST Clock</span>
+        </div>
+      </div>
+    </header>
+
+    <!-- 2. MAIN LAYOUT: SIDEBAR + WORKSPACE -->
+    <div class="main-wrapper">
+
+      <!-- LEFT SIDEBAR NAVIGATION (Dark Forest Green Theme) -->
+      <aside class="sidebar">
+        <!-- Sidebar Brand Header -->
+        <div class="sidebar-header">
+          <div class="portal-brand">
+            <div class="brand-logo-img-box">
+              <img src="img/adssu-logo.jpg" alt="Agusan del Sur State University Logo" class="sidebar-brand-logo" />
+            </div>
+            <div class="brand-title-wrap">
+              <div class="brand-title">ADSSU e-Forms</div>
+              <div class="brand-subtitle">Government Financial Portal</div>
+              <div class="brand-badge">• NGA Accounting Suite</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Real-time Form Search -->
+        <div class="sidebar-search-container">
+          <div class="search-input-wrapper">
+            <i class="fas fa-search search-icon"></i>
+            <input type="text" id="form-search" class="form-search-input" placeholder="Search forms (e.g. PO, JEV)..." autocomplete="off" />
+          </div>
+        </div>
+
+        <!-- Categorized Form Navigation Links -->
+        <nav class="sidebar-nav">
+          <!-- GROUP 1: PROCUREMENT & INVENTORY -->
+          <div class="nav-group group-procurement">
+            <div class="nav-group-title">
+              <div class="nav-group-title-left">
+                <i class="fas fa-boxes"></i>
+                <span>Procurement & Inventory</span>
+              </div>
+              <span class="group-count-pill">4 forms</span>
+            </div>
+            <ul class="nav-list">
+              <li>
+                <a href="#app61" class="nav-link active" data-form="app61">
+                  <div class="nav-link-left">
+                    <span class="app-badge">App 61</span>
+                    <span class="form-short-name">Purchase Order (PO)</span>
+                  </div>
+                  <i class="fas fa-chevron-right text-xs opacity-40"></i>
+                </a>
+              </li>
+              <li>
+                <a href="#app60" class="nav-link" data-form="app60">
+                  <div class="nav-link-left">
+                    <span class="app-badge">App 60</span>
+                    <span class="form-short-name">Purchase Request (PR)</span>
+                  </div>
+                  <i class="fas fa-chevron-right text-xs opacity-40"></i>
+                </a>
+              </li>
+              <li>
+                <a href="#app57" class="nav-link" data-form="app57">
+                  <div class="nav-link-left">
+                    <span class="app-badge">App 57</span>
+                    <span class="form-short-name">Supplies Ledger Card (SLC)</span>
+                  </div>
+                  <i class="fas fa-chevron-right text-xs opacity-40"></i>
+                </a>
+              </li>
+              <li>
+                <a href="#app58" class="nav-link" data-form="app58">
+                  <div class="nav-link-left">
+                    <span class="app-badge">App 58</span>
+                    <span class="form-short-name">Stock Card (SC)</span>
+                  </div>
+                  <i class="fas fa-chevron-right text-xs opacity-40"></i>
+                </a>
+              </li>
+            </ul>
+          </div>
+
+          <!-- GROUP 2: DISBURSEMENT & SETTLEMENT -->
+          <div class="nav-group group-disbursement">
+            <div class="nav-group-title">
+              <div class="nav-group-title-left">
+                <i class="fas fa-money-check-alt"></i>
+                <span>Disbursement & Settlement</span>
+              </div>
+              <span class="group-count-pill">2 forms</span>
+            </div>
+            <ul class="nav-list">
+              <li>
+                <a href="#app32" class="nav-link" data-form="app32">
+                  <div class="nav-link-left">
+                    <span class="app-badge">App 32</span>
+                    <span class="form-short-name">Disbursement Voucher (DV)</span>
+                  </div>
+                  <i class="fas fa-chevron-right text-xs opacity-40"></i>
+                </a>
+              </li>
+              <li>
+                <a href="#app44" class="nav-link" data-form="app44">
+                  <div class="nav-link-left">
+                    <span class="app-badge">App 44</span>
+                    <span class="form-short-name">Liquidation Report (LR)</span>
+                  </div>
+                  <i class="fas fa-chevron-right text-xs opacity-40"></i>
+                </a>
+              </li>
+            </ul>
+          </div>
+
+          <!-- GROUP 3: LEDGERS & BOOKKEEPING -->
+          <div class="nav-group group-ledgers">
+            <div class="nav-group-title">
+              <div class="nav-group-title-left">
+                <i class="fas fa-book-open"></i>
+                <span>Ledgers & Bookkeeping</span>
+              </div>
+              <span class="group-count-pill">3 forms</span>
+            </div>
+            <ul class="nav-list">
+              <li>
+                <a href="#app36" class="nav-link" data-form="app36">
+                  <div class="nav-link-left">
+                    <span class="app-badge">App 36</span>
+                    <span class="form-short-name">Journal Entry Voucher (JEV)</span>
+                  </div>
+                  <i class="fas fa-chevron-right text-xs opacity-40"></i>
+                </a>
+              </li>
+              <li>
+                <a href="#app5" class="nav-link" data-form="app5">
+                  <div class="nav-link-left">
+                    <span class="app-badge">App 5</span>
+                    <span class="form-short-name">General Ledger (GL)</span>
+                  </div>
+                  <i class="fas fa-chevron-right text-xs opacity-40"></i>
+                </a>
+              </li>
+              <li>
+                <a href="#app6" class="nav-link" data-form="app6">
+                  <div class="nav-link-left">
+                    <span class="app-badge">App 6</span>
+                    <span class="form-short-name">Subsidiary Ledger (SL)</span>
+                  </div>
+                  <i class="fas fa-chevron-right text-xs opacity-40"></i>
+                </a>
+              </li>
+            </ul>
+          </div>
+
+          <div class="no-search-results" id="no-search-results">
+            <i class="fas fa-info-circle mb-2" style="font-size: 20px;"></i>
+            <p>No matching GAM forms found.</p>
+          </div>
+        </nav>
+
+        <!-- Bottom Status Indicator -->
+        <div class="sidebar-footer">
+          <div class="save-status-indicator">
+            <span class="status-dot" id="save-dot"></span>
+            <div>
+              <span>• All changes saved locally</span>
+              <span class="save-timestamp" id="save-time-text">Ready</span>
+            </div>
+          </div>
+        </div>
+      </aside>
+
+      <!-- RIGHT WORKSPACE AREA -->
+      <main class="workspace-wrapper">
+        
+        <!-- WORKSPACE HEADER & ACTION TOOLBAR -->
+        <header class="workspace-toolbar">
+          <div class="toolbar-left">
+            <div class="breadcrumb-trail" id="breadcrumb-trail">
+              <span>ADSSU e-Forms</span>
+              <i class="fas fa-chevron-right"></i>
+              <span id="breadcrumb-category">Procurement & Inventory</span>
+              <i class="fas fa-chevron-right"></i>
+              <span id="breadcrumb-form" style="color: #0f172a; font-weight: 700;">Purchase Order (PO)</span>
+            </div>
+            <div class="toolbar-heading-row">
+              <h2 class="current-form-heading" id="toolbar-form-title">Appendix 61 — PURCHASE ORDER</h2>
+              <div class="ready-pill-badge">
+                <i class="fas fa-shield-alt" style="color: #059669;"></i>
+                <span>GAM NGAs Vol. II Compliant</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Top Action Buttons -->
+          <div class="toolbar-actions">
+            <button type="button" class="btn btn-sample" id="btn-sample-data" title="Populate realistic Philippine Government accounting data">
+              <i class="fas fa-magic"></i>
+              <span>Sample Data</span>
+            </button>
+            <button type="button" class="btn btn-clear" id="btn-clear-form" title="Reset this form to blank state">
+              <i class="fas fa-eraser"></i>
+              <span>Clear</span>
+            </button>
+            <button type="button" class="btn btn-excel" id="btn-export-excel" title="Download spreadsheet compatible with Microsoft Excel">
+              <i class="fas fa-file-excel"></i>
+              <span>Export to Excel</span>
+            </button>
+            <button type="button" class="btn btn-word" id="btn-export-word" title="Download editable document for Microsoft Word">
+              <i class="fas fa-file-word"></i>
+              <span>Export to Word</span>
+            </button>
+            <button type="button" class="btn btn-print" id="btn-print-pdf" title="Print official form or save to PDF">
+              <i class="fas fa-print"></i>
+              <span>Print / Save to PDF</span>
+            </button>
+          </div>
+        </header>
+
+        <!-- Centered Workspace Canvas for Official GAM Paper Sheet -->
+        <div class="workspace-canvas" id="workspace-canvas">
+          <div id="form-canvas-container">
+            <!-- Active Form Template Mounted Here -->
+          </div>
+        </div>
+
+      </main>
+
+    </div>
+
+  </div>
+
+  <!-- Toast Container -->
+  <div class="toast-container" id="toast-container"></div>
+
+  <!-- Application Scripts -->
+  <script src="js/logoBase64.js"></script>
+  <script src="js/calculations.js"></script>
+  <script src="js/sampleData.js"></script>
+  <script src="js/formsTemplates.js"></script>
+  <script src="js/exportHelper.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
